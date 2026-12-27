@@ -1,0 +1,7 @@
+split,model,execution,fallback,calls,correct,total,accuracy_pct,tokens,seconds,extra_keys,complete_tables,tables,paper_mean_pct
+test,0.6B,live,original_header_question,2,40,40,100.0,257,1.655,0,8,8,100.0
+replication,0.6B,live,original_header_question,1,9,13,69.231,127,1.331,0,2,3,66.667
+test,0.6B,replay,preference,2,40,40,100.0,302,,0,8,8,100.0
+test,1.7B,live,original_header_question,2,32,40,80.0,242,3.431,0,7,8,87.5
+replication,1.7B,live,original_header_question,1,13,13,100.0,124,2.165,0,3,3,100.0
+test,1.7B,replay,preference,2,40,40,100.0,291,,0,8,8,100.0

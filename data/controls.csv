@@ -1,0 +1,9 @@
+split,model,control,correct,total,accuracy_pct,tokens,seconds,extra_keys,complete_tables,tables,paper_mean_pct
+test,0.6B,original_header_question,36,40,90.0,977,5.164,0,7,8,87.5
+test,0.6B,code_only,22,40,55.0,0,0.0,0,5,8,62.5
+test,0.6B,ontology_match_and_code,27,40,67.5,0,0.0,0,6,8,75.0
+test,1.7B,original_header_question,27,40,67.5,930,18.306,0,6,8,75.0
+test,1.7B,code_only,22,40,55.0,0,0.001,0,5,8,62.5
+test,1.7B,ontology_match_and_code,27,40,67.5,0,0.0,0,6,8,75.0
+replication,0.6B,original_header_question,9,13,69.231,356,1.781,0,2,3,66.667
+replication,1.7B,original_header_question,9,13,69.231,341,2.706,0,2,3,66.667

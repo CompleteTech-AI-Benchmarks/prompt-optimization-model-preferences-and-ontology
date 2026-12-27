@@ -1,0 +1,5 @@
+model,format,origin,correct,total,accuracy_pct,tokens,seconds,extra_keys,complete_tables,tables,paper_mean_pct
+0.6B,layout,frozen,0,40,0.0,3550,18.72,3,0,8,0.0
+0.6B,glossary,exploratory,14,40,35.0,3835,31.255,3,3,8,37.5
+1.7B,glossary,frozen,23,40,57.5,3509,52.761,0,5,8,62.5
+1.7B,layout,exploratory,9,40,22.5,3703,69.759,0,2,8,25.0

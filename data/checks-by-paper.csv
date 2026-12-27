@@ -1,0 +1,93 @@
+split,model,experiment,condition,paper,version,route,correct,total,tokens,seconds,extra_keys
+test,0.6B,control,original_header_question,S++,2604.01709v1,,4,4,119,0.7523,0
+test,0.6B,control,original_header_question,GGBall,2506.07198v2,,5,5,129,0.809,0
+test,0.6B,control,original_header_question,LIR,2611.08788v1,,8,8,139,0.8507,0
+test,0.6B,control,original_header_question,CB-GVAE,2610.34227v1,,5,5,118,0.8105,0
+test,0.6B,control,original_header_question,Directo,2506.16404v3,,5,5,121,0.587,0
+test,0.6B,control,original_header_question,PolyGraph Discrepancy,2510.06122v2,,4,4,115,0.5037,0
+test,0.6B,control,original_header_question,GraphRCG,2403.01071v2,,0,4,116,0.418,0
+test,0.6B,control,original_header_question,SNACK,2610.19781v3,,5,5,120,0.4328,0
+test,0.6B,control,code_only,S++,2604.01709v1,,4,4,0,0.0004,0
+test,0.6B,control,code_only,GGBall,2506.07198v2,,0,5,0,0.0,0
+test,0.6B,control,code_only,LIR,2611.08788v1,,0,8,0,0.0,0
+test,0.6B,control,code_only,CB-GVAE,2610.34227v1,,0,5,0,0.0,0
+test,0.6B,control,code_only,Directo,2506.16404v3,,5,5,0,0.0,0
+test,0.6B,control,code_only,PolyGraph Discrepancy,2510.06122v2,,4,4,0,0.0,0
+test,0.6B,control,code_only,GraphRCG,2403.01071v2,,4,4,0,0.0,0
+test,0.6B,control,code_only,SNACK,2610.19781v3,,5,5,0,0.0,0
+test,0.6B,control,ontology_match_and_code,S++,2604.01709v1,,4,4,0,0.0,0
+test,0.6B,control,ontology_match_and_code,GGBall,2506.07198v2,,5,5,0,0.0,0
+test,0.6B,control,ontology_match_and_code,LIR,2611.08788v1,,0,8,0,0.0,0
+test,0.6B,control,ontology_match_and_code,CB-GVAE,2610.34227v1,,0,5,0,0.0001,0
+test,0.6B,control,ontology_match_and_code,Directo,2506.16404v3,,5,5,0,0.0,0
+test,0.6B,control,ontology_match_and_code,PolyGraph Discrepancy,2510.06122v2,,4,4,0,0.0,0
+test,0.6B,control,ontology_match_and_code,GraphRCG,2403.01071v2,,4,4,0,0.0,0
+test,0.6B,control,ontology_match_and_code,SNACK,2610.19781v3,,5,5,0,0.0,0
+replication,0.6B,control,original_header_question,SparseDiff,2311.02142v2,,4,4,111,0.5543,0
+replication,0.6B,control,original_header_question,G2PT,2501.01073v2,,0,4,127,0.5913,0
+replication,0.6B,control,original_header_question,SID and CID,2503.21592v2,,5,5,118,0.6354,0
+test,0.6B,routing,original_header_question,S++,2604.01709v1,code,4,4,0,0.0004,0
+test,0.6B,routing,original_header_question,GGBall,2506.07198v2,code,5,5,0,0.0003,0
+test,0.6B,routing,original_header_question,LIR,2611.08788v1,model,8,8,139,0.7997,0
+test,0.6B,routing,original_header_question,CB-GVAE,2610.34227v1,model,5,5,118,0.8544,0
+test,0.6B,routing,original_header_question,Directo,2506.16404v3,code,5,5,0,0.0002,0
+test,0.6B,routing,original_header_question,PolyGraph Discrepancy,2510.06122v2,code,4,4,0,0.0001,0
+test,0.6B,routing,original_header_question,GraphRCG,2403.01071v2,code,4,4,0,0.0001,0
+test,0.6B,routing,original_header_question,SNACK,2610.19781v3,code,5,5,0,0.0001,0
+replication,0.6B,routing,original_header_question,SparseDiff,2311.02142v2,code,4,4,0,0.0004,0
+replication,0.6B,routing,original_header_question,G2PT,2501.01073v2,model,0,4,127,1.3309,0
+replication,0.6B,routing,original_header_question,SID and CID,2503.21592v2,code,5,5,0,0.0001,0
+test,0.6B,alternative_format,glossary,S++,2604.01709v1,,0,4,619,9.0609,0
+test,0.6B,alternative_format,glossary,GGBall,2506.07198v2,,5,5,446,2.4586,0
+test,0.6B,alternative_format,glossary,LIR,2611.08788v1,,0,8,730,5.5542,0
+test,0.6B,alternative_format,glossary,CB-GVAE,2610.34227v1,,0,5,345,1.8044,3
+test,0.6B,alternative_format,glossary,Directo,2506.16404v3,,0,5,467,4.7693,0
+test,0.6B,alternative_format,glossary,PolyGraph Discrepancy,2510.06122v2,,4,4,335,1.6523,0
+test,0.6B,alternative_format,glossary,GraphRCG,2403.01071v2,,0,4,421,2.429,0
+test,0.6B,alternative_format,glossary,SNACK,2610.19781v3,,5,5,472,3.5267,0
+test,1.7B,control,original_header_question,S++,2604.01709v1,,4,4,112,3.0247,0
+test,1.7B,control,original_header_question,GGBall,2506.07198v2,,0,5,122,2.1664,0
+test,1.7B,control,original_header_question,LIR,2611.08788v1,,0,8,131,2.7338,0
+test,1.7B,control,original_header_question,CB-GVAE,2610.34227v1,,5,5,111,2.6722,0
+test,1.7B,control,original_header_question,Directo,2506.16404v3,,5,5,114,2.3412,0
+test,1.7B,control,original_header_question,PolyGraph Discrepancy,2510.06122v2,,4,4,111,2.0864,0
+test,1.7B,control,original_header_question,GraphRCG,2403.01071v2,,4,4,113,1.718,0
+test,1.7B,control,original_header_question,SNACK,2610.19781v3,,5,5,116,1.5637,0
+test,1.7B,control,code_only,S++,2604.01709v1,,4,4,0,0.0014,0
+test,1.7B,control,code_only,GGBall,2506.07198v2,,0,5,0,0.0,0
+test,1.7B,control,code_only,LIR,2611.08788v1,,0,8,0,0.0,0
+test,1.7B,control,code_only,CB-GVAE,2610.34227v1,,0,5,0,0.0,0
+test,1.7B,control,code_only,Directo,2506.16404v3,,5,5,0,0.0,0
+test,1.7B,control,code_only,PolyGraph Discrepancy,2510.06122v2,,4,4,0,0.0,0
+test,1.7B,control,code_only,GraphRCG,2403.01071v2,,4,4,0,0.0,0
+test,1.7B,control,code_only,SNACK,2610.19781v3,,5,5,0,0.0,0
+test,1.7B,control,ontology_match_and_code,S++,2604.01709v1,,4,4,0,0.0,0
+test,1.7B,control,ontology_match_and_code,GGBall,2506.07198v2,,5,5,0,0.0,0
+test,1.7B,control,ontology_match_and_code,LIR,2611.08788v1,,0,8,0,0.0,0
+test,1.7B,control,ontology_match_and_code,CB-GVAE,2610.34227v1,,0,5,0,0.0001,0
+test,1.7B,control,ontology_match_and_code,Directo,2506.16404v3,,5,5,0,0.0,0
+test,1.7B,control,ontology_match_and_code,PolyGraph Discrepancy,2510.06122v2,,4,4,0,0.0,0
+test,1.7B,control,ontology_match_and_code,GraphRCG,2403.01071v2,,4,4,0,0.0,0
+test,1.7B,control,ontology_match_and_code,SNACK,2610.19781v3,,5,5,0,0.0,0
+replication,1.7B,control,original_header_question,SparseDiff,2311.02142v2,,0,4,106,0.8211,0
+replication,1.7B,control,original_header_question,G2PT,2501.01073v2,,4,4,124,0.9793,0
+replication,1.7B,control,original_header_question,SID and CID,2503.21592v2,,5,5,111,0.9053,0
+test,1.7B,routing,original_header_question,S++,2604.01709v1,code,4,4,0,0.0005,0
+test,1.7B,routing,original_header_question,GGBall,2506.07198v2,code,5,5,0,0.0003,0
+test,1.7B,routing,original_header_question,LIR,2611.08788v1,model,0,8,131,1.9373,0
+test,1.7B,routing,original_header_question,CB-GVAE,2610.34227v1,model,5,5,111,1.4921,0
+test,1.7B,routing,original_header_question,Directo,2506.16404v3,code,5,5,0,0.0002,0
+test,1.7B,routing,original_header_question,PolyGraph Discrepancy,2510.06122v2,code,4,4,0,0.0001,0
+test,1.7B,routing,original_header_question,GraphRCG,2403.01071v2,code,4,4,0,0.0001,0
+test,1.7B,routing,original_header_question,SNACK,2610.19781v3,code,5,5,0,0.0001,0
+replication,1.7B,routing,original_header_question,SparseDiff,2311.02142v2,code,4,4,0,0.0003,0
+replication,1.7B,routing,original_header_question,G2PT,2501.01073v2,model,4,4,124,2.1644,0
+replication,1.7B,routing,original_header_question,SID and CID,2503.21592v2,code,5,5,0,0.0002,0
+test,1.7B,alternative_format,layout,S++,2604.01709v1,,0,4,413,6.2123,0
+test,1.7B,alternative_format,layout,GGBall,2506.07198v2,,0,5,464,7.036,0
+test,1.7B,alternative_format,layout,LIR,2611.08788v1,,0,8,735,12.2609,0
+test,1.7B,alternative_format,layout,CB-GVAE,2610.34227v1,,0,5,386,8.205,0
+test,1.7B,alternative_format,layout,Directo,2506.16404v3,,0,5,424,9.3099,0
+test,1.7B,alternative_format,layout,PolyGraph Discrepancy,2510.06122v2,,0,4,348,7.8516,0
+test,1.7B,alternative_format,layout,GraphRCG,2403.01071v2,,4,4,439,8.1525,0
+test,1.7B,alternative_format,layout,SNACK,2610.19781v3,,5,5,494,10.7308,0

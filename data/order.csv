@@ -1,0 +1,7 @@
+split,task,model,distinct_tables,distinct_observations,preference_first,ontology_first,ontology_first_wins,preference_first_wins,tied
+test,table,0.6B,6,27,14,14,0,0,6
+test,header,0.6B,6,27,13,5,0,2,4
+replication,header,0.6B,2,9,4,4,0,0,2
+test,table,1.7B,6,27,18,22,1,0,5
+test,header,1.7B,6,27,27,27,0,0,6
+replication,header,1.7B,2,9,9,9,0,0,2
