@@ -2,7 +2,7 @@
 
 **CompleteTech LLC** · Research tables, study 02 · December 27, 2026
 
-[Download the interactive report](https://github.com/CompleteTech-AI-Benchmarks/prompt-optimization-model-preferences-and-ontology/raw/refs/heads/main/report.html) · [Results by paper](PAPERS.md) · [Methods](METHODS.md) · [CSV files](data/) · [Routing experiment](ROUTING.md)
+[Download the report and data (ZIP)](https://github.com/CompleteTech-AI-Benchmarks/prompt-optimization-model-preferences-and-ontology/archive/refs/heads/main.zip) · [Results by paper](PAPERS.md) · [Methods](METHODS.md) · [CSV files](data/) · [Routing experiment](ROUTING.md)
 
 **No prompt order won across tasks.** On Qwen3 1.7B, putting the ontology first improved full-table extraction from 22 to 26 correct observations out of 40. All four gains came from one paper. On 0.6B, putting the preference first helped header selection. The two orders tied in the other two comparisons.
 
@@ -36,7 +36,7 @@ A unique metric match let code read six of eight tables without inference. On th
 
 ## Explore the evidence
 
-Save [report.html](report.html) using GitHub’s **Download raw file** button and open it locally. It works offline. Filter by task, paper or evaluation set and switch between accuracy and tokens.
+Extract the ZIP and open [report.html](report.html) in a browser. The interactive report works offline. Filter by task, paper or evaluation set and switch between accuracy and tokens.
 
 | Question | Evidence |
 | --- | --- |
