@@ -1,0 +1,5 @@
+for: CompleteTech-AI-Benchmarks/prompt-optimization-model-preferences-and-ontology
+subtitle: How prompt order and glossaries change Qwen3 accuracy
+chips:
+  key:
+  - Eight held-out papers
