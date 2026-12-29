@@ -1,12 +1,12 @@
 {
- "config_sha256": "9372e1d3d308adcf6d38edd4a30699f9ff8e768ce924a3eee25d11e67a0385b2",
+ "config_sha256": "dca57c4873dc21649581bb5ce9ac039a6aae328365865c731fff56845c23cd94",
  "evidence": {
-  "config_sha256": "9372e1d3d308adcf6d38edd4a30699f9ff8e768ce924a3eee25d11e67a0385b2",
+  "config_sha256": "dca57c4873dc21649581bb5ce9ac039a6aae328365865c731fff56845c23cd94",
   "inputs": {
    "description": "Read benchmark results on how model preferences and ontology glossaries change Qwen3 accuracy on research tables.",
    "icon_sha256": "e81727044159ac620c1af9c3c64585465bca7c4973128393e43ca20f969f2d8c",
    "language": "HTML",
-   "license": null,
+   "license": "CC-BY-4.0",
    "override_sha256": "be7b736d36fa14d30bf999ae55d418d652b5a041b97c22ec27de1ef70b666150",
    "owner": "CompleteTech-AI-Benchmarks",
    "repo": "prompt-optimization-model-preferences-and-ontology",
@@ -21,7 +21,7 @@
   "missing": [],
   "outputs": {
    "README.md": {
-    "sha256": "94368358d8f8177fa6fcf9109b2ce2ffdd17139a97ed31e9650c96a84c8a6c83"
+    "sha256": "f0f554faa3b1407aaddf79b07c37f20814fe0b6338b5fa306aa5965bf7324de5"
    },
    "assets/accuracy.png": {
     "sha256": "69a8b57b79e72d4571d82dc49edb60864a36db6955f8cf62a8ac51d77111227e"
@@ -30,7 +30,7 @@
     "sha256": "aa5bbb4a60ca56fbe4ebf4513ae0f02080c6453b8587326ad2897f8161788662"
    },
    "docs/images/banner.png": {
-    "sha256": "6e5f6aff78d3ff615a85d5b457e6b9ca505d2c8b9f0d4327ee2626daac2f5cb3"
+    "sha256": "180e1440a595fbce31f523d4b4726e38db327af4aec336a67ad1115d28b09960"
    },
    "docs/images/card.svg": {
     "sha256": "2cb902faf9e79f4d95676b368b54afcbc611320407d0848dcb9a165ee14b1465"
@@ -40,12 +40,12 @@
   "scope": "recorded-outputs",
   "version": 1
  },
- "fingerprint": "669168beb076d78d1f8574e81aa799fc5a6bfb9dd1117a544ae82b01b6056d0e",
+ "fingerprint": "8cc700405fd6f902c8f94c287cab68c518cd9c4657c78ed506a93329e142baca",
  "inputs": {
   "description": "Read benchmark results on how model preferences and ontology glossaries change Qwen3 accuracy on research tables.",
   "icon_sha256": "e81727044159ac620c1af9c3c64585465bca7c4973128393e43ca20f969f2d8c",
   "language": "HTML",
-  "license": null,
+  "license": "CC-BY-4.0",
   "override_sha256": "be7b736d36fa14d30bf999ae55d418d652b5a041b97c22ec27de1ef70b666150",
   "owner": "CompleteTech-AI-Benchmarks",
   "repo": "prompt-optimization-model-preferences-and-ontology",
@@ -59,7 +59,7 @@
  },
  "outputs": {
   "banner.png": {
-   "bytes": 145777,
+   "bytes": 149705,
    "chips": [
     {
      "box": [
@@ -82,9 +82,20 @@
      "kind": "attr",
      "source": "meta",
      "text": "HTML"
+    },
+    {
+     "box": [
+      855.8,
+      257.8,
+      131.9,
+      38
+     ],
+     "kind": "attr",
+     "source": "license",
+     "text": "CC-BY-4.0"
     }
    ],
-   "fingerprint": "669168beb076d78d1f8574e81aa799fc5a6bfb9dd1117a544ae82b01b6056d0e",
+   "fingerprint": "8cc700405fd6f902c8f94c287cab68c518cd9c4657c78ed506a93329e142baca",
    "icon_source": "repo",
    "px": [
     2560,
@@ -92,22 +103,22 @@
    ],
    "repository_id": 1514007379,
    "scale": 2,
-   "sha256": "6e5f6aff78d3ff615a85d5b457e6b9ca505d2c8b9f0d4327ee2626daac2f5cb3"
+   "sha256": "180e1440a595fbce31f523d4b4726e38db327af4aec336a67ad1115d28b09960"
   },
   "card.svg": {
    "bytes": 28487,
-   "fingerprint": "669168beb076d78d1f8574e81aa799fc5a6bfb9dd1117a544ae82b01b6056d0e",
+   "fingerprint": "8cc700405fd6f902c8f94c287cab68c518cd9c4657c78ed506a93329e142baca",
    "repository_id": 1514007379,
    "sha256": "2cb902faf9e79f4d95676b368b54afcbc611320407d0848dcb9a165ee14b1465"
   }
  },
  "provenance": {
-  "fingerprint": "669168beb076d78d1f8574e81aa799fc5a6bfb9dd1117a544ae82b01b6056d0e",
+  "fingerprint": "8cc700405fd6f902c8f94c287cab68c518cd9c4657c78ed506a93329e142baca",
   "first_run_at": "2026-12-28T23:05:03Z",
-  "last_changed_at": "2026-12-28T23:05:03Z",
-  "last_run_at": "2026-12-28T23:05:03Z",
+  "last_changed_at": "2026-12-29T00:09:25Z",
+  "last_run_at": "2026-12-29T00:09:25Z",
   "publisher": "CompleteTech LLC",
-  "run_count": 1,
+  "run_count": 2,
   "skill": "github-showcase-skill",
   "skill_url": "https://github.com/CompleteTech-Skills/github-showcase-skill",
   "skill_version": "1.0.0",
