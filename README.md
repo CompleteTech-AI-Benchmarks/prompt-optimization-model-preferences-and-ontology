@@ -15,6 +15,7 @@
 <!-- showcase:badges:start -->
 ![Language HTML](https://img.shields.io/badge/language-HTML-1E3A8A)
 ![Type Workspace](https://img.shields.io/badge/type-Workspace-005ADD)
+![License CC-BY-4.0](https://img.shields.io/badge/license-CC--BY--4.0-64748B)
 <!-- showcase:badges:end -->
 
 <!-- showcase:tagline:start -->
@@ -81,6 +82,12 @@ The [model preferences study](https://github.com/CompleteTech-AI-Benchmarks/prom
 [CompleteTech LLC](https://www.complete.tech) · *Innovation at Every Integration* · @CompleteTechLLC · 1-844-TECH-WIN
 
 CompleteTech LLC reserves all rights in its names, marks, tagline and brand artwork.
+
+## License
+
+Text, figures and data are licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); see [`LICENSE`](LICENSE).
+Copyright (c) 2026 CompleteTech LLC. CompleteTech names and logos are reserved. The papers and
+models used in the study belong to their owners and are not covered.
 
 <!-- showcase:credit:start -->
 <!-- generated-by: github-showcase-skill v=1.0.0 std=ct-std-v1 -->
